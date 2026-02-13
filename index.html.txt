@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruang Kenangan Cinta - Hadiah Valentine Khusus</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #FFF8DC, #FFB6C1);
+            color: #8B0000;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+        .section {
+            margin: 50px 0;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s ease;
+        }
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .message {
+            font-size: 1.5em;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        .highlight {
+            background: #8B0000;
+            color: #FFF8DC;
+            padding: 5px 10px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        .button {
+            background: #FFB6C1;
+            color: #8B0000;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.3s;
+        }
+        .button:hover {
+            background: #8B0000;
+            color: #FFF8DC;
+            transform: scale(1.05);
+        }
+        .surprise {
+            display: none;
+            background: rgba(255, 182, 193, 0.9);
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 50px;
+        }
+        .illustration {
+            font-size: 3em;
+            margin: 20px 0;
+        }
+        @media (max-width: 600px) {
+            .message { font-size: 1.2em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Halaman Pembuka -->
+        <div class="section visible" id="intro">
+            <div class="illustration">💌</div>
+            <div class="message">
+                <p>Hai Sayang, ada sesuatu yang ingin aku tunjukkan padamu. Bukan sekadar ucapan Valentine biasa, tapi sebuah ruang kecil yang aku buat khusus untuk kita. Klik tombol di bawah untuk masuk ke dunia kenangan kita yang penuh kejutan. Siap merasa seperti sedang membuka hadiah perasaan satu per satu? 😊</p>
+                <button class="button" onclick="nextSection('story')">Mulai Perjalanan</button>
+            </div>
+        </div>
+
+        <!-- Section 1: Cerita Perjalanan Cinta -->
+        <div class="section" id="story">
+            <div class="illustration">🌟</div>
+            <h2>Perjalanan Kita dari Awal</h2>
+            <div class="message">
+                <p>Ingat waktu pertama kali kita ketemu? Kamu lagi sibuk dengan kopi di kafe itu, dan aku yang malah ngeliatin kamu dari jauh. Ternyata, cinta bisa datang dari hal-hal sederhana kayak itu. Dari obrolan random tentang film favorit, sampai sekarang kita udah jalanin ini bareng-bareng. Kadang lucu, kadang bikin kesel, tapi selalu bikin aku senyum. Kamu tahu nggak, setiap hari bersamamu rasanya kayak petualangan baru yang nggak mau aku lepasin.</p>
+                <p class="highlight">Dan ya, aku masih suka banget cara kamu ketawa kalau aku lagi bercanda bodoh.</p>
+            </div>
+            <button class="button" onclick="nextSection('moments')">Lanjut ke Momen-Momen Kita</button>
+        </div>
+
+        <!-- Section 2: Momen Bermakna -->
+        <div class="section" id="moments">
+            <div class="illustration">📸</div>
+            <h2>Momen-Momen Sederhana yang Bermakna</h2>
+            <div class="message">
+                <p>Mungkin terlihat kecil, tapi ini yang bikin aku selalu rindu. Waktu kita jalan-jalan di taman hujan-hujan, kamu yang pegang payung buat aku. Atau malam-malam nonton film sambil makan popcorn, dan kamu yang selalu pilih film romantis meski aku lebih suka action. Haha, ingat waktu aku lupa ulang tahunmu dan kamu malah bilang "Nggak apa-apa, yang penting kamu ada di sini"? Itu yang bikin aku sadar, cinta itu bukan tentang sempurna, tapi tentang menerima satu sama lain.</p>
+                <p class="highlight">Dan nostalgia banget ya, waktu pertama kali kita ciuman di bawah pohon itu. Masih terasa hangat sampai sekarang.</p>
+            </div>
+            <button class="button" onclick="nextSection('likes')">Lanjut ke Hal-Hal yang Aku Sukai</button>
+        </div>
+
+        <!-- Section 3: Hal-Hal yang Disukai -->
+        <div class="section" id="likes">
+            <div class="illustration">❤️</div>
+            <h2>Hal-Hal yang Aku Sukai dari Dirimu</h2>
+            <div class="message">
+                <p>Aku suka cara kamu senyum kalau lagi bahagia, kayak dunia jadi lebih cerah. Diam-diam, aku juga suka kebiasaanmu minum teh panas sambil baca buku di pagi hari – itu bikin kamu kelihatan tenang banget. Dan ya, aku suka banget kalau kamu marah-marah kecil karena aku lupa cuci piring, tapi akhirnya malah ketawa bareng. Kamu tahu nggak, hal-hal kecil kayak itu yang bikin aku jatuh cinta lagi dan lagi.</p>
+                <p class="highlight">Oh, dan jangan lupa, aku suka banget kalau kamu peluk aku dari belakang tanpa alasan. Rasanya kayak rumah.</p>
+            </div>
+            <button class="button" onclick="nextSection('surprise')">Scroll ke Bawah untuk Kejutan Terakhir</button>
+        </div>
+
+        <!-- Surprise Section -->
+        <div class="section surprise" id="surprise">
+            <div class="illustration">🎁</div>
+            <h2>Kejutan Khusus untukmu</h2>
+            <div class="message">
+                <p>Wah, kamu berhasil sampai sini! Ini bagian yang aku simpan paling dalam. Aku mau bilang, terima kasih ya, Sayang, karena udah ada di hidupku. Kamu bikin aku jadi orang yang lebih baik, lebih bahagia. Harapan aku ke depan? Semoga kita bisa terus jalanin ini, lewatin badai dan matahari bareng. Aku cinta kamu, lebih dari yang bisa aku ungkapin dengan kata-kata. Ini bukan cuma hadiah Valentine, tapi janji aku buat kamu.</p>
+                <p class="highlight">Dan ingat, kalau nanti kita tua, aku masih mau jalan-jalan sambil pegang tangan kayak dulu. 😘</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Fungsi untuk navigasi antar section
+        function nextSection(id) {
+            const current = document.querySelector('.section.visible');
+            if (current) current.classList.remove('visible');
+            const next = document.getElementById(id);
+            next.classList.add('visible');
+            next.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Efek muncul bertahap saat scroll
+        const sections = document.querySelectorAll('.section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.5 });
+
+        sections.forEach(section => observer.observe(section));
+
+        // Surprise muncul setelah scroll ke bawah
+        window.addEventListener('scroll', () => {
+            const surprise = document.getElementById('surprise');
+            if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 100) {
+                surprise.style.display = 'block';
+                surprise.classList.add('visible');
+            }
+        });
+    </script>
+</body>
+</html>
